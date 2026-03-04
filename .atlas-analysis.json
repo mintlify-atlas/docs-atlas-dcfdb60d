@@ -1,0 +1,88 @@
+{
+  "projectType": "sdk-library",
+  "projectName": "UX Writing Skill",
+  "projectDescription": "Agent Skill for systematic UX writing that scales content quality through AI-powered design system enforcement.",
+  "theme": "willow",
+  "primaryColor": "#6366F1",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "installation",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/quality-standards",
+              "concepts/ux-patterns",
+              "concepts/voice-and-tone",
+              "concepts/editing-process"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/buttons-and-links",
+              "guides/error-messages",
+              "guides/success-messages",
+              "guides/empty-states",
+              "guides/form-fields",
+              "guides/notifications",
+              "guides/accessibility",
+              "guides/figma-integration"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/templates",
+              "reference/examples",
+              "reference/benchmarks",
+              "reference/checklist"
+            ]
+          },
+          {
+            "group": "About",
+            "pages": [
+              "changelog",
+              "contributing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Four quality standards framework (Purposeful, Concise, Conversational, Clear)",
+    "Common UX text patterns with examples (buttons, errors, empty states, forms, notifications)",
+    "Voice and tone adaptation guidance for different contexts and emotional states",
+    "Accessibility guidelines for screen readers, cognitive accessibility, and WCAG compliance",
+    "Research-backed benchmarks for sentence length, comprehension rates, and reading levels",
+    "Fillable templates for errors, empty states, and onboarding flows",
+    "Real-world before/after improvements with scoring analysis",
+    "Figma integration for reviewing copy directly from designs"
+  ],
+  "publicApiSurface": [
+    "Core quality standards: Purposeful, Concise, Conversational, Clear",
+    "UX text patterns: Titles, Buttons, Error messages, Success messages, Empty states, Form fields, Notifications",
+    "Voice chart template for establishing brand personality",
+    "Content usability checklist for evaluating text quality",
+    "Accessibility guidelines reference",
+    "Error message template (validation, system, blocking, permission errors)",
+    "Empty state template (first-use, user-cleared, error states)",
+    "Onboarding flow template with step-by-step guidance",
+    "Real-world improvements examples with scoring",
+    "Tone adaptation framework by emotional state",
+    "UX text benchmarks (sentence length, comprehension rates, reading levels)",
+    "Claude/Codex Figma integration guides"
+  ]
+}
